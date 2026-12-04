@@ -17,7 +17,11 @@ After a planned career break for family responsibilities, I transitioned into da
 
 -Machine Learning & Predictive Modeling
 
--Databricks (beginner), PyTorch & Snowflake (introductory)
+-Databricks (beginner)
+
+-PyTorch & Snowflake (introductory)
+
+-Pyspark
 
 I bring strong analytical thinking, adaptability, and curiosity, and I am comfortable learning new domains quickly and contributing in fast-paced environments.
 
