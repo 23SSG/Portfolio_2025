@@ -150,7 +150,7 @@ Tools: Excel, Python, SQL
 - Independent projects (Python, SQL, Power BI,Tableau)
   
 
-- Machine Learning & end-to-end workflows (in progress)
+- Machine Learning & end-to-end workflows
 
 ---
 
