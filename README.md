@@ -116,7 +116,8 @@ Tools: Excel, Python, SQL
    🔗 GitHub:[https://github.com/23SSG/Medical-Transcription-NLP-Analysis-with-spaCY)]
   
 - **Utility _Risk_Management (Databricks + PySpark + MLFlow)**
-   🔗 GitHub:[https://github.com/23SSG/Utility_Risk_Project] 
+   🔗 GitHub:[https://github.com/23SSG/Utility_Risk_Project]
+   📝 Article: LinkedIn:[https://www.linkedin.com/pulse/building-end-to-end-grid-outage-transformer-risk-pipeline-s-pradhan-tsrpc]
 
 
 **What this demonstrates**
