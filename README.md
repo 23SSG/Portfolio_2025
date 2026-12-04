@@ -28,7 +28,7 @@ Each project below links to a dedicated repository with code, analysis, and docu
 
 ---
 
-🧹 **01 — Data Cleaning Projects**
+# 🧹 **01 — Data Cleaning Projects**
 
 Focus: real-world data preparation and analysis
 Tools: Excel, Python, SQL
