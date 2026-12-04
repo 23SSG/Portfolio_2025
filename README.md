@@ -115,7 +115,7 @@ Tools: Excel, Python, SQL
 - **Medical Transcription NLP Analysis (spaCy + scispaCy)**
    🔗 GitHub:[https://github.com/23SSG/Medical-Transcription-NLP-Analysis-with-spaCY)]
   
-   - **Utility _Risk_Management (Databricks + PySpark + MLFlow)**
+- **Utility _Risk_Management (Databricks + PySpark + MLFlow)**
    🔗 GitHub:[https://github.com/23SSG/Utility_Risk_Project] 
 
 
@@ -127,7 +127,7 @@ Tools: Excel, Python, SQL
 
 - Interpretable ML outputs
   
-- Natrual Language Processing
+- Natural Language Processing
 
 ---
 # *Here I showcase full workflow projects:
