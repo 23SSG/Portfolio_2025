@@ -114,9 +114,9 @@ Tools: Excel, Python, SQL
 
 - **Medical Transcription NLP Analysis (spaCy + scispaCy)**
    🔗 GitHub:[https://github.com/23SSG/Medical-Transcription-NLP-Analysis-with-spaCY)]
-
-  ** Utility_Risk_Management_project**
-  🔗 GitHub:[https://github.com/23SSG/Utility_Risk_Project]
+  
+   - **Utility _Risk_Management (Databricks + PySpark + MLFlow)**
+   🔗 GitHub:[https://github.com/23SSG/Utility_Risk_Project] 
 
 
 **What this demonstrates**
